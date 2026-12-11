@@ -21,7 +21,7 @@
     {
       "type": "Script Operator",
       "args": {
-        "content": "https://raw.githubusercontent.com/xream/scripts/refs/heads/main/surge/modules/sub-store-scripts/sub-info/sum.js",
+        "content": "https://raw.githubusercontent.com/Moyucharm/substore/refs/heads/main/sum.js",
         "mode": "link",
         "arguments": {}
       },
@@ -103,7 +103,7 @@
     {
       "type": "Script Operator",
       "args": {
-        "content": "https://raw.githubusercontent.com/Keywos/rule/main/rename.js#bl=true&blkey=%E5%AE%B6%E5%AE%BD%2BIPLC%2BIEPL%2B%E8%90%BD%E5%9C%B0%2BIPv6%2B%E7%9B%B4%E8%BF%9E%2BDIRECT%3E%E7%9B%B4%E8%BF%9E%2BDirect%3E%E7%9B%B4%E8%BF%9E%2B%E5%85%8D%E4%B8%AD%E7%BB%A7%3E%E7%9B%B4%E8%BF%9E&flag=true&in=true&nm=true&out=en%2Bcn",
+        "content": "https://raw.githubusercontent.com/Moyucharm/substore/refs/heads/main/rename.js#bl=true&blkey=%E5%AE%B6%E5%AE%BD%2BIPLC%2BIEPL%2B%E8%90%BD%E5%9C%B0%2BIPv6%2B%E7%9B%B4%E8%BF%9E%2BDIRECT%3E%E7%9B%B4%E8%BF%9E%2BDirect%3E%E7%9B%B4%E8%BF%9E%2B%E5%85%8D%E4%B8%AD%E7%BB%A7%3E%E7%9B%B4%E8%BF%9E&flag=true&in=true&nm=true&out=en%2Bcn",
         "mode": "link",
         "arguments": {
           "bl": "true",
