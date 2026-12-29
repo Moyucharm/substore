@@ -78,11 +78,11 @@ tun:
 rule-providers:
   reject:
     type: http
-    format: yaml
+    format: mrs
     interval: 86400
     behavior: domain
-    url: "https://fastly.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/reject.txt"
-    path: "./ruleset/loyalsoldier/reject.yaml"
+    url: "https://fastly.jsdelivr.net/gh/DustinWin/ruleset_geodata@mihomo-ruleset/ads.mrs"
+    path: "./ruleset/mrs/reject.mrs"
 
   customdirect:
     type: http
@@ -94,19 +94,19 @@ rule-providers:
 
   icloud:
     type: http
-    format: yaml
+    format: mrs
     interval: 86400
     behavior: domain
-    url: "https://fastly.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/icloud.txt"
-    path: "./ruleset/loyalsoldier/icloud.yaml"
+    url: "https://fastly.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/icloud.mrs"
+    path: "./ruleset/mrs/icloud.mrs"
 
   apple:
     type: http
-    format: yaml
+    format: mrs
     interval: 86400
     behavior: domain
-    url: "https://fastly.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/apple.txt"
-    path: "./ruleset/loyalsoldier/apple.yaml"
+    url: "https://fastly.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/apple.mrs"
+    path: "./ruleset/mrs/apple.mrs"
 
   google:
     type: http
@@ -118,67 +118,67 @@ rule-providers:
 
   proxy:
     type: http
-    format: yaml
+    format: mrs
     interval: 86400
     behavior: domain
-    url: "https://fastly.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/proxy.txt"
-    path: "./ruleset/loyalsoldier/proxy.yaml"
+    url: "https://fastly.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/geolocation-!cn.mrs"
+    path: "./ruleset/mrs/proxy.mrs"
 
   direct:
     type: http
-    format: yaml
+    format: mrs
     interval: 86400
     behavior: domain
-    url: "https://fastly.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/direct.txt"
-    path: "./ruleset/loyalsoldier/direct.yaml"
+    url: "https://fastly.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/cn.mrs"
+    path: "./ruleset/mrs/direct.mrs"
 
   private:
     type: http
-    format: yaml
+    format: mrs
     interval: 86400
     behavior: domain
-    url: "https://fastly.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/private.txt"
-    path: "./ruleset/loyalsoldier/private.yaml"
+    url: "https://fastly.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/private.mrs"
+    path: "./ruleset/mrs/private.mrs"
 
   tld-not-cn:
     type: http
-    format: yaml
+    format: mrs
     interval: 86400
     behavior: domain
-    url: "https://fastly.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/tld-not-cn.txt"
-    path: "./ruleset/loyalsoldier/tld-not-cn.yaml"
+    url: "https://fastly.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/tld-!cn.mrs"
+    path: "./ruleset/mrs/tld-not-cn.mrs"
 
   gfw:
     type: http
-    format: yaml
+    format: mrs
     interval: 86400
     behavior: domain
-    url: "https://fastly.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/gfw.txt"
-    path: "./ruleset/loyalsoldier/gfw.yaml"
+    url: "https://fastly.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/gfw.mrs"
+    path: "./ruleset/mrs/gfw.mrs"
 
   telegramcidr:
     type: http
-    format: yaml
+    format: mrs
     interval: 86400
     behavior: ipcidr
-    url: "https://fastly.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/telegramcidr.txt"
-    path: "./ruleset/loyalsoldier/telegramcidr.yaml"
+    url: "https://fastly.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geoip/telegram.mrs"
+    path: "./ruleset/mrs/telegramcidr.mrs"
 
   cncidr:
     type: http
-    format: yaml
+    format: mrs
     interval: 86400
     behavior: ipcidr
-    url: "https://fastly.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/cncidr.txt"
-    path: "./ruleset/loyalsoldier/cncidr.yaml"
+    url: "https://fastly.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geoip/cn.mrs"
+    path: "./ruleset/mrs/cncidr.mrs"
 
   lancidr:
     type: http
-    format: yaml
+    format: mrs
     interval: 86400
     behavior: ipcidr
-    url: "https://fastly.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/lancidr.txt"
-    path: "./ruleset/loyalsoldier/lancidr.yaml"
+    url: "https://fastly.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geoip/private.mrs"
+    path: "./ruleset/mrs/lancidr.mrs"
 
   applications:
     type: http
